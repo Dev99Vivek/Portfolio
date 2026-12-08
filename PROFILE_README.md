@@ -13,11 +13,11 @@
 | Project | What it is |
 |---|---|
 | [ZENITH / VOID](https://github.com/Dev99Vivek/VOID) | Android focus and app-blocking application |
-| [MedTutor AI](https://github.com/Dev99Vivek/Med-ai) | Medical learning assistant and literature search |
 | [SHADOW](https://github.com/Dev99Vivek/Ai-voice) | Android AI-assistant workspace and mobile companion |
 | [Music Player](https://github.com/Dev99Vivek/Music-Player) | Expo / React Native music player |
 | [Gemini Chat Assistant](https://github.com/Dev99Vivek/AI) | React chatbot with server-side Gemini API proxy |
 | [Developer Portfolio](https://github.com/Dev99Vivek/Portfolio) | React and FastAPI portfolio application |
+| [Ecommerce UI](https://github.com/Dev99Vivek/Ecommerce) | React storefront learning project |
 
 ## Technologies
 
