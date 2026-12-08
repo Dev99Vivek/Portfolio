@@ -1,42 +1,44 @@
 # Dev — Developer Profile
 
-> Student developer building practical web, AI and Android applications.
+> Student developer building web, AI and Android applications.
 
 ## About
 
 - Interested in full-stack development, Android apps and applied AI.
-- Building projects with React, TypeScript, Python and modern backend tools.
-- Focused on learning by shipping, testing and improving real applications.
+- Learning by building, testing and improving practical projects.
+- Working with JavaScript, TypeScript, Python and modern backend tools.
 
-## Featured work
+## Featured projects
 
-| Project | What it is |
+| Project | Overview |
 |---|---|
-| [ZENITH / VOID](https://github.com/Dev99Vivek/VOID) | Android focus and app-blocking application |
-| [SHADOW](https://github.com/Dev99Vivek/Ai-voice) | Android AI-assistant workspace and mobile companion |
-| [Music Player](https://github.com/Dev99Vivek/Music-Player) | Expo / React Native music player |
-| [Gemini Chat Assistant](https://github.com/Dev99Vivek/AI) | React chatbot with server-side Gemini API proxy |
-| [Developer Portfolio](https://github.com/Dev99Vivek/Portfolio) | React and FastAPI portfolio application |
-| [Ecommerce UI](https://github.com/Dev99Vivek/Ecommerce) | React storefront learning project |
+| [VOID](https://github.com/Dev99Vivek/VOID) | Android productivity and focus application |
+| [SHADOW](https://github.com/Dev99Vivek/Ai-voice) | AI-assistant workspace with web and mobile components |
+| [Music Player](https://github.com/Dev99Vivek/Music-Player) | Music player built with Expo and React Native |
+| [Gemini Chat Assistant](https://github.com/Dev99Vivek/AI) | React chatbot using a server-side Gemini API endpoint |
+| [Portfolio](https://github.com/Dev99Vivek/Portfolio) | Full-stack portfolio using React and FastAPI |
+| [Binary Converter](https://github.com/Dev99Vivek/Binary-Converter) | Number-system conversion utility |
 
-## Technologies
+## Tech stack
 
 - **Frontend:** React, JavaScript, TypeScript, Vite
 - **Mobile:** Android, Expo, React Native
 - **Backend:** Python, FastAPI, Node.js, Express
-- **Data:** MongoDB, PostgreSQL
+- **Databases:** MongoDB, PostgreSQL
 - **Tools:** Git, GitHub, Vercel, Termux
 
-## Current focus
+## Current priorities
 
-- Improving code quality, security and documentation.
-- Adding tests and reproducible build instructions.
-- Publishing working demos and clear project screenshots.
+- Improving code quality and application security.
+- Adding tests and reproducible setup instructions.
+- Publishing clear demos and project screenshots.
 
-## Contact
+## Find me
 
 - GitHub: [@Dev99Vivek](https://github.com/Dev99Vivek)
 
 ---
 
-*This file is a profile README draft. To show it on the GitHub profile, create a public repository named exactly Dev99Vivek and place this content in that repository's README.md.*
+## Activate this profile README
+
+This is a draft stored in the Portfolio repository. To display it on the GitHub profile, create a **public repository named exactly `Dev99Vivek`** and copy this content into its root `README.md`.
